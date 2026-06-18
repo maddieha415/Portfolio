@@ -6,7 +6,7 @@ export const profile = {
   email: "maddieha415@gmail.com",
   phoneDisplay: "+1 424 413 6477",
   phoneHref: "+14244136477",
-  resumeUrl: "/Chaeeunha_Resume-3.pdf",
+  resumeUrl: "/Chaeeun-Ha-Resume.pdf",
   vcardUrl: "/chaeeun-ha.vcf",
   portraitUrl: "/profile/chaeeun-profile.jpg"
 };

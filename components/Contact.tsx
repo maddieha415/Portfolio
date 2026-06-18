@@ -36,7 +36,7 @@ export function Contact() {
           <ContactButton
             href={profile.resumeUrl}
             label="Download Resume"
-            download="Chaeeunha_Resume-3.pdf"
+            download="Chaeeun-Ha-Resume.pdf"
             primary
           >
             <Download aria-hidden size={16} />
